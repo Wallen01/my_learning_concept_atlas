@@ -117,3 +117,16 @@ sources: ["[[Source title]]"]
 
 一次匯入只有在以下項目皆完成時才算成功：來源可追溯、概念有中文速解、主題符合受控規則、Obsidian 連結可用、網站可瀏覽、原始檔安全歸檔且未加入 Git、變更已成功推送至 `main`。
 
+## 9. 簡報模式：`製作簡報`
+
+使用者說「製作簡報」時，依下列規則建立以本 Wiki 為知識來源的教學 HTML 簡報：
+
+1. 先確認五項輸入：主題、目標讀者、時間或頁數上限、可使用的 Wiki 範圍、封面資訊。未提供的個人封面資訊以明確的待填欄位保留，不得虛構。
+2. 內容只能來自 `vault/`；`vault/` 預設唯讀。缺少可追溯資料時，回報並走「同步 raw」流程補資料，不得自行補寫。
+3. 依序產生並檢查：初版 source-map（段落層 A1）→ outline（B）→ slides（C）→ 逐頁、逐核心主張 source-map（A2）→ HTML（D）。
+4. 每項檢查最多修正兩輪；兩輪後仍無來源支持的主張，刪除或回 Wiki 補資料，並記錄於 `reports/validation-report.md`。
+5. 簡報只可修改 `deck-src/`、`website/deck/`、`reports/`、本章所需的 `scripts/` 與文件；不得修改 `website/index.html` 與 `website/assets/`。
+6. 不生成 AI 圖片；視覺化只使用 HTML/CSS/SVG 圖形或使用者提供且可公開的素材。
+7. A1、A2、B、C、D 全數通過後，才可為簡報變更 `git add`、commit 並 `git push origin main`；任何一項未通過，禁止 commit 或 push。本規則是「同步 raw」以外的明確例外。
+8. 回報投影片數、各檢查結果與修正輪次、commit ID（如有）與簡報網址。
+

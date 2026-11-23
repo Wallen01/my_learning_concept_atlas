@@ -1,0 +1,11 @@
+{
+  "slides": [
+    {"id": "slide-01", "objective": "說明學習目標與內容範圍。"},
+    {"id": "slide-02", "objective": "理解序列資料為何需要表示前後關係。"},
+    {"id": "slide-03", "objective": "用白話理解 Attention 如何選擇相關資訊。"},
+    {"id": "slide-04", "objective": "理解 Transformer 如何以 Attention 建模 token 關係。"},
+    {"id": "slide-05", "objective": "理解位置編碼為何不可少。"},
+    {"id": "slide-06", "objective": "比較 RNN 與 Transformer 的處理方式。"},
+    {"id": "slide-07", "objective": "回顧三個基本概念並提供來源。"}
+  ]
+}

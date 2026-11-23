@@ -1,0 +1,42 @@
+{
+  "initial_sections": [
+    {
+      "section": "序列與順序問題",
+      "sources": ["vault/concepts/recurrent-neural-network.md", "vault/concepts/positional-encoding.md"]
+    },
+    {
+      "section": "Attention 與 Transformer",
+      "sources": ["vault/concepts/attention.md", "vault/concepts/transformer.md"]
+    },
+    {
+      "section": "位置資訊",
+      "sources": ["vault/concepts/positional-encoding.md"]
+    }
+  ],
+  "slides": [
+    {"slide_id": "slide-01", "claims": []},
+    {"slide_id": "slide-02", "claims": [
+      {"text": "RNN 逐步處理序列，並將先前資訊保存在 hidden state。", "sources": ["vault/concepts/recurrent-neural-network.md"]},
+      {"text": "標準 Self-Attention 沒有內建的序列順序感。", "sources": ["vault/concepts/positional-encoding.md"]}
+    ]},
+    {"slide_id": "slide-03", "claims": [
+      {"text": "Attention 依相關性為不同輸入資訊分配不同權重。", "sources": ["vault/concepts/attention.md"]},
+      {"text": "Attention 可讓模型取用輸入中不同部分的資訊，而非壓縮成一個固定狀態。", "sources": ["vault/concepts/attention.md"]}
+    ]},
+    {"slide_id": "slide-04", "claims": [
+      {"text": "Transformer architecture 使用 attention layers 建模 token 間的關係。", "sources": ["vault/concepts/transformer.md"]},
+      {"text": "Transformer 中許多位置的計算可以平行進行。", "sources": ["vault/concepts/transformer.md"]}
+    ]},
+    {"slide_id": "slide-05", "claims": [
+      {"text": "位置編碼把序列順序資訊加入或結合到 token 表示中。", "sources": ["vault/concepts/positional-encoding.md"]}
+    ]},
+    {"slide_id": "slide-06", "claims": [
+      {"text": "RNN 在每個時間步重複使用 transition function 並向後傳遞 hidden state。", "sources": ["vault/concepts/recurrent-neural-network.md"]},
+      {"text": "Transformer 使用 attention layers 建模 token 關係，許多位置可平行計算。", "sources": ["vault/concepts/transformer.md"]}
+    ]},
+    {"slide_id": "slide-07", "claims": [
+      {"text": "Attention 依相關性分配權重。", "sources": ["vault/concepts/attention.md"]},
+      {"text": "位置編碼補上序列順序資訊。", "sources": ["vault/concepts/positional-encoding.md"]}
+    ]}
+  ]
+}

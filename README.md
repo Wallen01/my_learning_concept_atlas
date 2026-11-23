@@ -9,6 +9,18 @@
 3. 本機以 Obsidian 開啟 `vault/`。
 4. 本機預覽網站：`python3 -m http.server 8000 -d website`。
 
+## 教學 HTML 簡報
+
+簡報內容存放於 `deck-src/`，由 `vault/` 的概念與來源筆記支援。執行下列指令可先驗證內容，再產生靜態簡報資料：
+
+```sh
+python3 scripts/validate-deck.py
+python3 scripts/build-deck.py
+python3 -m http.server 8000 -d website
+```
+
+開啟 `http://localhost:8000/deck/` 瀏覽。詳細的 loop、graph 與繳交規劃見 [LLM_Wiki_HTML_ppt.md](LLM_Wiki_HTML_ppt.md)。
+
 ## 資料夾
 
 - `raw/`：尚未處理的資料；不會提交至 GitHub。
