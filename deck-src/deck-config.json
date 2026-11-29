@@ -9,11 +9,5 @@
     "vault/concepts/attention.md",
     "vault/concepts/transformer.md",
     "vault/concepts/positional-encoding.md"
-  ],
-  "cover_fields": {
-    "school": "【待填：學校】",
-    "student_id": "【待填：學號】",
-    "department": "【待填：系級】",
-    "name": "【待填：姓名】"
-  }
+  ]
 }

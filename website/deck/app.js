@@ -34,7 +34,6 @@
     const title = `<p class="eyebrow">${escapeHtml(slide.eyebrow || '')}</p><h2>${escapeHtml(slide.title)}</h2>`;
     let content = '';
     if (slide.type === 'cover') {
-      const fields = deck.meta.cover_fields;
       content = `<p class="subtitle">${escapeHtml(slide.subtitle)}</p><p class="body">${escapeHtml(slide.body)}</p>`;
       slideElement.innerHTML = `<p class="eyebrow">${escapeHtml(slide.eyebrow)}</p><h1>${escapeHtml(slide.title)}</h1>${content}`;
       return;

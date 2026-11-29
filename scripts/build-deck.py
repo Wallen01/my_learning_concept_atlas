@@ -30,7 +30,6 @@ def main() -> None:
             "title": config["title"],
             "subtitle": config["subtitle"],
             "audience": config["audience"],
-            "cover_fields": config["cover_fields"],
             "built_on": str(date.today())
         },
         "slides": slides
