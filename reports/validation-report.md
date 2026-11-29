@@ -14,5 +14,5 @@
 | D 技術檢查 | 通過：本機靜態伺服器實測上一頁／下一頁、右方向鍵與 `#slide-2`、`#slide-3` hash；Attention 頁面版面正常。 |
 | 修正輪次 | 0（首次驗證通過） |
 | 被刪除或補資料的主張 | 無 |
-| 未解決問題 | 封面個人資訊與 GitHub Pages 正式網址待使用者提供／部署。 |
-| 簡報網址 | 【待填】 |
+| 未解決問題 | 無。 |
+| 簡報網址 | https://wallen01.github.io/my_learning_concept_atlas/deck/ |
