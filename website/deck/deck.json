@@ -3,12 +3,6 @@
     "title": "Transformer 與 Attention：LLM 如何理解序列",
     "subtitle": "給初學者的 7 頁教學簡報",
     "audience": "不熟悉深度學習的初學者",
-    "cover_fields": {
-      "school": "【待填：學校】",
-      "student_id": "【待填：學號】",
-      "department": "【待填：系級】",
-      "name": "【待填：姓名】"
-    },
     "built_on": "2026-11-23"
   },
   "slides": [

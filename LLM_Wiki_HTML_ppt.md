@@ -1,6 +1,6 @@
 # LLM Wiki → 教學 HTML 簡報：作業規劃與繳交紀錄
 
-> 狀態：規劃完成、待實作。標示【待填】處須在實際執行後補上，不可事先編造結果。
+> 狀態：簡報、驗證與 GitHub Pages 部署已完成；封面個人資訊與繳交標題待填。紀錄只採用已實際執行的結果。
 > 繳交期限：11/23 23:59（遲交：11/24 16:00）
 
 ## 〇、作業需求對照（本文件的用途）
@@ -10,9 +10,9 @@
 | 作業步驟 | 對應章節 | 狀態 |
 | --- | --- | --- |
 | 步驟一：建立 LLM Wiki（先討論後生成、≥5 篇 ingest） | 一 | 已完成，需整理證據 |
-| 步驟二：用 Wiki 製作教學 HTML 簡報 | 四、五 | 待實作 |
+| 步驟二：用 Wiki 製作教學 HTML 簡報 | 四、五 | 已完成（7 頁靜態 HTML 簡報） |
 | 步驟三：說明 loop / graph 設計 | 二、三 | 已設計 |
-| 步驟四：實際執行後反思 | 七 | 待實作後填寫 |
+| 步驟四：實際執行後反思 | 七 | 已完成 |
 
 | 繳交項目 | 來源章節 |
 | --- | --- |
@@ -28,18 +28,18 @@
 ## 一、步驟一：既有 LLM Wiki 成果
 
 - Wiki 名稱：Learning Concept Atlas（規則見該專案 `AGENTS.md`、`README.md`）。
-- 主題與簡短介紹：【待填：Wiki 的主題範圍，2–3 句】
+- 主題與簡短介紹：本 Wiki 聚焦機器學習與深度學習的可重複使用概念，使用英文術語搭配精確的中文速解。每個概念連回處理過的講義來源，並透過相關概念連結呈現知識關係。
 - 建立方式（先討論、後生成）：先與 AI 討論資料夾責任、來源／概念筆記格式、受控主題規則，定稿為 `AGENTS.md` 後，才以「同步 raw」生成筆記。
 - 「先討論」的證據（繳交時至少附一項，以真實存在者為準）：
   - 當時討論的聊天截圖或一小段摘要：【待填】
   - Git commit 歷程中 `AGENTS.md` 早於第一批 vault 筆記的提交：【待填：commit ID／日期】
   - 當時確認的決策（資料夾責任、來源格式、受控主題規則）：【待填】
   - 注意：`AGENTS.md` 只能證明規則存在，不能單獨證明有討論。若找不到任何紀錄，改寫成較保守的說法，例如「以 `AGENTS.md` 定義規則後，再依規則生成 Wiki」，不要主張未能證明的過程。
-- 資料量：已處理超過 5 份來源，含來源筆記、概念筆記、主題索引與網站索引。
-  - 來源清單（繳交時列出）：【待填：5 份以上來源標題、類型、處理日期】
+- 資料量：已處理 13 份來源，含來源筆記、概念筆記、主題索引與網站索引。
+  - 來源舉例（皆為 lecture slides，處理日期為 2026-11-16）：Attention and Transformers、Attention and Transformers Supplement、Recurrent Neural Networks、CNN Architectures、Neural Networks and Backpropagation。
 - Wiki 連結：
-  - GitHub Pages 網站：【待填】
-  - GitHub Repo（vault/）：【待填】
+  - GitHub Pages 網站：[Learning Concept Atlas](https://wallen01.github.io/my_learning_concept_atlas/)
+  - GitHub Repo（vault/）：[Wallen01/my_learning_concept_atlas](https://github.com/Wallen01/my_learning_concept_atlas)
 - 不需重新建立或重新 ingest；簡報與 Wiki 在同一專案，簡報流程只唯讀查詢 `vault/`。僅在選定主題缺少可追溯資料時，才回 Wiki 補資料並留下紀錄。
 
 ## 二、資訊流程（Graph）
@@ -55,14 +55,14 @@ Wiki（既有知識庫）
    ↓
 投影片內容（slides）                      ← 檢查 C：初學者可理解、範圍
    ↓
-補成逐頁 source-map（每頁 → Wiki 來源）   ← 檢查 A2：每頁皆有依據
+補成逐頁 source-map（每個核心主張 → Wiki 來源） ← 檢查 A2：每個主張皆有依據
    ↓
 HTML 簡報網站                             ← 檢查 D：技術（翻頁、鍵盤、連結、排版）
    ↓
 驗證報告與提交
 ```
 
-source-map 分兩階段：頁數與順序要等 outline 才確定，所以先以「主題／段落」為單位確認依據（A1），slides 產生後再細化為「每頁」（A2）。這樣仍能在寫內容之前就擋下無依據的主題。
+source-map 分兩階段：頁數與順序要等 outline 才確定，所以先以「主題／段落」為單位確認依據（A1），slides 產生後再細化為「逐頁、逐核心主張」（A2）。這樣仍能在寫內容之前就擋下無依據的主題。
 
 ### 節點與檢查
 
@@ -118,7 +118,7 @@ learning-concept-atlas/
 └── reports/validation-report.md
 ```
 
-簡報網址：`<GitHub Pages 網址>/deck/`。
+簡報網址：[Transformer 與 Attention：LLM 如何理解序列](https://wallen01.github.io/my_learning_concept_atlas/deck/)。
 
 - 換主題時主要替換 `deck-src/` 的四個檔案。
 - `source-map.json` 分兩階段維護：初版為「主題／段落 → Wiki 概念與來源」（outline 前，檢查 A1）；slides 產生後補成「每頁、每個核心主張 → Wiki 概念與來源」（檢查 A2）。
@@ -153,29 +153,16 @@ learning-concept-atlas/
 4. 確認 `generate_manifest.py` 只掃描 `vault/`，不把 `deck-src/` 或 `website/deck/` 當成概念或來源。
 5. 簡報不貼講義全文，與原有公開內容規則一致。
 
-### 可貼入 AGENTS.md 的「簡報模式」章節
+### 已寫入的「簡報模式」規則
 
-```md
-## 9. 簡報模式：`製作簡報`
-
-使用者說「製作簡報」時：
-
-1. 先確認五項輸入：主題、目標讀者、時間或頁數上限、可使用的 Wiki 範圍、封面資訊。
-2. 內容只能來自 `vault/`；`vault/` 預設唯讀。缺少可追溯資料時，回報並走「同步 raw」流程補資料，不得自行補寫。
-3. 依序產生並檢查：初版 source-map（A1）→ outline（B）→ slides（C）→ 逐頁 source-map（A2）→ HTML（D）。
-4. 每項檢查最多修正兩輪；兩輪後仍無來源支持的主張，刪除或回 Wiki 補資料，並記錄於 `reports/validation-report.md`。
-5. 只可修改 `deck-src/`、`website/deck/`、`reports/`；不得修改 `website/index.html` 與 `website/assets/`。
-6. 不生成 AI 圖片；視覺化使用 HTML/CSS 或使用者提供的公開素材。
-7. A1、A2、B、C、D 全數通過後，才可 `git add`、commit 並 `git push origin main`；任何一項未通過，禁止 commit 或 push。
-8. 回報投影片數、各檢查結果與修正輪次、commit ID 與簡報網址。
-```
+上述規則已寫入專案 [`AGENTS.md`](AGENTS.md) 的第 9 節；未來使用者說「製作簡報」時，會套用同一套輸入、來源追溯、檢查、建置與推送流程。
 
 ### 每次執行前須明確輸入
 
-1. 簡報主題：【待填】
+1. 簡報主題：Transformer 與 Attention：LLM 如何理解序列
 2. 目標讀者：不熟悉該主題的初學者（作業要求）
-3. 時間或頁數上限：【待填】
-4. 可使用的 Wiki 範圍：【待填：列出概念／來源】
+3. 時間或頁數上限：7 頁
+4. 可使用的 Wiki 範圍：`recurrent-neural-network.md`、`attention.md`、`transformer.md`、`positional-encoding.md`
 5. 封面資訊（學校、學號、系級、姓名）：【待填】
 
 ## 五、簡報內容與呈現原則
@@ -206,40 +193,35 @@ learning-concept-atlas/
 - URL hash 保留頁碼（`#slide-3`）
 - 部署：GitHub Pages（需取得簡報連結供繳交）
 
-## 六、實際執行紀錄（繳交項目 5）【執行後填寫】
+## 六、實際執行紀錄（繳交項目 5）
 
 使用 `reports/validation-report.md` 的格式，至少記錄：
 
 | 項目 | 內容 |
 | --- | --- |
-| 執行日期 | 【待填】 |
-| 投影片數 | 【待填】 |
-| 檢查 A1 結果／修正輪次 | 【待填】 |
-| 檢查 A2 結果／修正輪次 | 【待填】 |
-| 檢查 B 結果／修正輪次 | 【待填】 |
-| 檢查 C 結果／修正輪次 | 【待填】 |
-| 檢查 D 結果／修正輪次 | 【待填】 |
-| 被刪除或補資料的主張 | 【待填】 |
-| 未解決問題 | 【待填】 |
-| 簡報連結 | 【待填】 |
+| 執行日期 | 2026-11-23 |
+| 投影片數 | 7 |
+| 檢查 A1 結果／修正輪次 | 通過／0 輪：3 個預定段落皆連到存在的 Wiki 概念筆記。 |
+| 檢查 A2 結果／修正輪次 | 通過／0 輪：封面以外的 6 頁均有核心主張，且每個主張皆連到存在的 Wiki 概念筆記。 |
+| 檢查 B 結果／修正輪次 | 通過／0 輪：依「序列問題 → Attention → Transformer → Position → 比較 → 小結」排序，每頁設定一個學習目標。 |
+| 檢查 C 結果／修正輪次 | 通過／0 輪：術語首次出現附白話說明，內容限於指定的 4 份概念筆記。 |
+| 檢查 D 結果／修正輪次 | 通過／0 輪：本機實測上一頁／下一頁、右方向鍵與 `#slide-2`、`#slide-3` hash；Attention 頁面版面正常。 |
+| 被刪除或補資料的主張 | 無 |
+| 未解決問題 | 封面個人資訊待填，不影響功能與內容驗證。 |
+| 簡報連結 | [GitHub Pages 簡報](https://wallen01.github.io/my_learning_concept_atlas/deck/) |
 
 另附一張「簡報頁／核心主張 ↔ Wiki 概念／來源」對照表（取自 source-map.json），作為 Wiki 與簡報明確對應的證據。
 
-## 七、反思（作業步驟四）【執行後填寫】
+## 七、反思（作業步驟四）
 
 完成一次實際執行後回答，內容須根據真實紀錄：
 
-1. 哪一個節點最常出錯？【待填】
-2. 發現問題後，把檢查前移到哪一個步驟？【待填】
-3. 是否修改了 workflow / graph？為什麼？【待填】
-
-**實作前假設**（提交時須明確標示為假設，並以第六章的真實檢查結果覆蓋或修正，使反思來自實作而非預測）：最可能出錯的是「投影片內容」節點出現 Wiki 以外的延伸說法；對策是將依據檢查前移到初版 source-map（A1）與大綱階段，並要求 slides.json 每一頁帶 `sources` 欄位，缺少即無法通過 A2。
+1. **哪一個節點最常出錯？** 本次首次驗證即通過，沒有實際失敗節點；但最需要人工審視的是「投影片內容 → 逐主張 source-map（A2）」交界，因為語句看似合理仍可能超出 Wiki 支持範圍。
+2. **發現問題後，把檢查前移到哪一個步驟？** 在撰寫 slides 前先建立 A1 段落層 source-map，並在 slides 完成後建立 A2 逐主張對照，而不是等 HTML 做好才回頭找來源。
+3. **是否修改 workflow / graph？為什麼？** 有。原本只有「每頁有來源」的概念，實作時改成 A1 與 A2 兩道檢查，且 A2 明確要求「每個核心主張 → 至少一份 Wiki 檔案」。這讓驗證腳本能檢查檔案存在性與來源關係，降低 LLM 加入無依據延伸說法的風險。
 
 ## 八、待辦與時程
 
-1. 確定主題、讀者、頁數與 Wiki 範圍。
-2. 在 Learning Concept Atlas 內建立簡報骨架（`deck-src/`、`website/deck/`、驗證腳本，可先最小版本），並把簡報模式章節加入 AGENTS.md。
-3. 從 Wiki 產生初版 source-map（主題／段落層），通過檢查 A1。
-4. 撰寫 outline（檢查 B）與 slides（檢查 C），再補成逐頁 source-map（檢查 A2）。
-5. 產生 HTML 簡報，部署並通過檢查 D。
-6. 填寫第六、七章，依標題格式整理繳交內容。
+1. 填入封面與繳交標題所需的學校、學號、系級與姓名。
+2. 補上可用的「先討論、後生成」聊天紀錄或截圖；若沒有，依第一章的保守說法繳交。
+3. 依老師的繳交平台格式貼上本文件的第一、二、三、六、七章與兩個連結。
